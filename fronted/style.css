@@ -7,7 +7,9 @@ body{
     justify-content: center;
     align-items: center;
     background: linear-gradient(135deg, #6d0808,#4d4586,#500c0c);
+    font-family: 'Segoe UI';
 }
+
 
 #tarjeta{
     border: 1px solid rgb(178, 178, 178);
