@@ -8,6 +8,8 @@ body{
     align-items: center;
     background: linear-gradient(135deg, #6d0808,#4d4586,#500c0c);
     font-family: 'Segoe UI';
+    margin: 0;
+    padding: 0;
 }
 
 
