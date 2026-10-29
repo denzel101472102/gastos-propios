@@ -58,3 +58,11 @@ select{
 hr{
     width: 100%;
 }
+
+.cuadrado{ color: black;
+            background-color: white;
+            border-radius: 100px;
+            box-shadow: 10px;
+
+
+}
