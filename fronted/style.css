@@ -7,11 +7,7 @@ body{
     justify-content: center;
     align-items: center;
     background: linear-gradient(135deg, #6d0808,#4d4586,#500c0c);
-    font-family: 'Segoe UI';
-    margin: 0;
-    padding: 0;
 }
-
 
 #tarjeta{
     border: 1px solid rgb(178, 178, 178);
@@ -59,10 +55,14 @@ hr{
     width: 100%;
 }
 
-.cuadrado{ color: black;
-            background-color: white;
-            border-radius: 100px;
-            box-shadow: 10px;
+dd, dt {
+    margin: 0;
+    padding: 0;
+}
+
+.monton, .descrip {
+    
+
 
 
 }
